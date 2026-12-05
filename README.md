@@ -12,5 +12,4 @@
 - Organizing coursework and personal projects with clear documentation
 
 ### Connect With Me
-- LinkedIn: https://www.linkedin.com/in/hiruni-hansika-srimali/
 - Email: hirunihansika131@gmail.com
